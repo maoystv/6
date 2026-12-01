@@ -90,7 +90,7 @@
             "key": "小鹿",
             "name": "💝分享巨鹿",
             "type": 3,
-            "api": "./PY/分享者小鹿.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/分享者小鹿.py",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 0
