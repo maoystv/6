@@ -424,7 +424,10 @@
       "key": "GZ",
       "name": "💝分享瓜子",
       "type": 3,
-      "api": "./PY/瓜子APP.py"
+      "api": "./PY/瓜子APP.py",
+       "searchable": 1,
+       "quickSearch": 1,
+       "filterable": 0
     },
     {
       "key": "壹影.py",
