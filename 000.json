@@ -67,9 +67,7 @@
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py"
     },
 	
-	{"key": "蓝鹰","name": "💝分享蓝鹰","type": 3,"api": "https://raw.giteeusercontent.com/monosodium-glutamate/wjwj/raw/master/lib/get.js","searchable": 1,"changeable": 1,"ext": {"host": "http://103.217.190.91:5566","key": "hagYExMdMkeWfemK","Iv": "hagYExMdMkeWfemK",  "init": "V122",
-                "api": 2,
-                "ua": "okhttp/3.10.0"}},
+	{"key": "蓝鹰","name": "💝分享蓝鹰","type": 3,"api": "https://raw.giteeusercontent.com/monosodium-glutamate/wjwj/raw/master/lib/get.js","searchable": 1,"changeable": 1,"ext": {"host": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt","key": "oW5UxZ5kWVr1DI69","Iv": "oW5UxZ5kWVr1DI69","api":2,"init": "initV122","ua": "okhttp/3.10.0"}},
  {
       "key": "橘汁",
       "name": "💝分享橘汁",
