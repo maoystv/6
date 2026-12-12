@@ -198,7 +198,7 @@
             "key": "pikpak",
             "name": "💝分享Pi盘",
             "type": 3,
-            "api": "./py/PikPak分享-v1.py",
+            "api": "./PY/PikPak分享-v1.py",
             "searchable": 0,
             "quickSearch": 0,
             "filterable": 0,
