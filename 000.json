@@ -185,26 +185,8 @@
             "quickSearch": 1,
             "filterable": 0
         },
-        {
-            "key": "push_agent",
-            "name": "💝分享Uc盘",
-            "type": 3,
-            "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
-            "ext": {
-                "mode": "uc,quark,fj,lz,yd"
-            }
-        },
-        {
-            "key": "pikpak",
-            "name": "💝分享Pi盘",
-            "type": 3,
-            "api": "./PY/PikPak分享-v1.py",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://mypikpak.com/s/VOzS7c4Lpa03GLt4goIM2zZSo2"
-        },
-        {
+    
+{
       "key": "GZ",
       "name": "💝分享瓜子",
       "type": 3,
