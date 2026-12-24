@@ -132,6 +132,13 @@
             "quickSearch": 0,
             "filterable": 0
         },
+	{
+            "key": "zy4ktv",
+            "name": "💝分享追忆",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/df8416dcdee4dab62d8dd3c3a8e43831.py",
+            "searchable": 1
+        },
         {
             "key": "fktv",
             "name": "💝分享凡客",
