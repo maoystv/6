@@ -123,6 +123,13 @@
    "order_num": 5,
    "ext": ""
   },
+
+	{
+            "key": "椰子",
+            "name": "💝分享椰子",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/00d2c2b1f00269354f1ec838663fa8f2.py"
+        },
   {
             "key": "mqxhtv",
             "name": "💝分享星河",
