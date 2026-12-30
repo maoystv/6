@@ -123,7 +123,12 @@
    "order_num": 5,
    "ext": ""
   },
-  
+  {
+            "key": "影探",
+            "name": "💝分享探戈",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/PsiRUxXiULlCxTgXqicRIvzZV21bayx1/影探.py"
+        },
   {
             "key": "mqxhtv",
             "name": "💝分享星河",
